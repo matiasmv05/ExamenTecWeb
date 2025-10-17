@@ -78,7 +78,7 @@
 						"header": [],
 						"body": {
 							"mode": "raw",
-							"raw": "{\r\n    \"name\": \"hola Moron\",\r\n    \"email\": \"holaMV@email.com\"\r\n}",
+							"raw": "{\r\n    \"name\": \"matias Moron\",\r\n    \"email\": \"matiasMV@email.com\"\r\n}",
 							"options": {
 								"raw": {
 									"language": "json"
@@ -370,7 +370,7 @@
 						"header": [],
 						"body": {
 							"mode": "raw",
-							"raw": "{\r\n  \"userId\": 1,  // ← EL ID QUE OBTUVISTE DEL PASO 2\r\n  \"totalAmount\": 150.50,\r\n  \"status\": \"Pending\",\r\n  \"orderItems\": []\r\n}"
+							"raw": "{\r\n  \"userId\": 1,  \r\n  \"totalAmount\": 150.50,\r\n  \"status\": \"Pending\",\r\n  \"orderItems\": []\r\n}"
 						},
 						"url": {
 							"raw": "http://localhost:5044/api/Orders/user/{userId}/orders",

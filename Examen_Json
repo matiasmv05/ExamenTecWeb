@@ -1,0 +1,439 @@
+{
+	"info": {
+		"_postman_id": "390dd083-86fe-4c87-94d6-b0f0fd1001da",
+		"name": "New Collection",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "48047632",
+		"_collection_link": "https://matiasmv2005-2712449.postman.co/workspace/matias-Moron's-Workspace~cf300735-4d80-4c7a-805a-9d4715c0393d/collection/48047632-390dd083-86fe-4c87-94d6-b0f0fd1001da?action=share&source=collection_link&creator=48047632"
+	},
+	"item": [
+		{
+			"name": "UserControllet",
+			"item": [
+				{
+					"name": "getall",
+					"request": {
+						"method": "GET",
+						"header": []
+					},
+					"response": []
+				},
+				{
+					"name": "getbyId",
+					"request": {
+						"method": "GET",
+						"header": []
+					},
+					"response": []
+				},
+				{
+					"name": "MostrarEfectivo",
+					"request": {
+						"method": "GET",
+						"header": []
+					},
+					"response": []
+				},
+				{
+					"name": "IngresarUsuarios",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"name\": \"Luis Angulo\",\r\n    \"email\": \"Lucho@email.com\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:5044/api/Users",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "5044",
+							"path": [
+								"api",
+								"Users"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "BorrarUsuarios",
+					"request": {
+						"method": "GET",
+						"header": []
+					},
+					"response": []
+				},
+				{
+					"name": "Actualizar Usuarios",
+					"request": {
+						"method": "PUT",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"name\": \"hola Moron\",\r\n    \"email\": \"holaMV@email.com\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:5044/api/Users/1",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "5044",
+							"path": [
+								"api",
+								"Users",
+								"1"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Ingresar Plata",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"billetera\":1000\r\n}"
+						},
+						"url": {
+							"raw": "http://localhost:5044/api/Users/1/billetera/llenar",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "5044",
+							"path": [
+								"api",
+								"Users",
+								"1",
+								"billetera",
+								"llenar"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "ProductController",
+			"item": [
+				{
+					"name": "GetALL",
+					"request": {
+						"method": "GET",
+						"header": []
+					},
+					"response": []
+				},
+				{
+					"name": "GetbyId",
+					"request": {
+						"method": "GET",
+						"header": []
+					},
+					"response": []
+				},
+				{
+					"name": "IngresarProducto",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"name\": \"Laptop Gaming Pro\",\r\n    \"description\": \"Laptop para gaming de alta gama con RTX 4070\",\r\n    \"price\": 1599.99,\r\n    \"stock\": 15,\r\n    \"category\": \"Electrónicos\",\r\n    \"sellerId\": 1,\r\n    \"imageUrl\": \"https://example.com/laptop-pro.jpg\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:5044/api/Products",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "5044",
+							"path": [
+								"api",
+								"Products"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "ActualizarProductos",
+					"request": {
+						"method": "PUT",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"id\": 1,\r\n    \"name\": \"Laptop Gaming Pro Actualizada\",\r\n    \"description\": \"Laptop para gaming con RTX 4070 - Modelo 2024\",\r\n    \"price\": 1399.99,\r\n    \"stock\": 8,\r\n    \"category\": \"Electrónicos\",\r\n    \"sellerId\": 1,\r\n    \"imageUrl\": \"https://example.com/laptop-pro-actualizada.jpg\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:5044/api/Products/1",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "5044",
+							"path": [
+								"api",
+								"Products",
+								"1"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "EliminarProducto",
+					"request": {
+						"method": "GET",
+						"header": []
+					},
+					"response": []
+				},
+				{
+					"name": "MostrarPorCategoria",
+					"request": {
+						"method": "GET",
+						"header": []
+					},
+					"response": []
+				},
+				{
+					"name": "MostrarPorVendedor",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:5044/api/Products/seller/{sellerId}",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "5044",
+							"path": [
+								"api",
+								"Products",
+								"seller",
+								"{sellerId}"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "CambiarStock",
+					"request": {
+						"method": "GET",
+						"header": []
+					},
+					"response": []
+				},
+				{
+					"name": "New Request",
+					"request": {
+						"method": "GET",
+						"header": []
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "OrderController",
+			"item": [
+				{
+					"name": "GetAll",
+					"request": {
+						"method": "GET",
+						"header": []
+					},
+					"response": []
+				},
+				{
+					"name": "GetById",
+					"request": {
+						"method": "GET",
+						"header": []
+					},
+					"response": []
+				},
+				{
+					"name": "CrearOrden",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"userId\": 1,\r\n  \"totalAmount\": 150.50,\r\n  \"status\": \"Pending\",\r\n  \"orderItems\": [\r\n    {\r\n      \"productId\": 1,  // ← USAR EL ID REAL DEL PRODUCTO\r\n      \"productName\": \"Laptop Gaming\",\r\n      \"quantity\": 1,\r\n      \"unitPrice\": 150.50,\r\n      \"subtotal\": 150.50\r\n    }\r\n  ]\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:5044/api/Orders",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "5044",
+							"path": [
+								"api",
+								"Orders"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "EliminarOrden",
+					"request": {
+						"method": "GET",
+						"header": []
+					},
+					"response": []
+				},
+				{
+					"name": "MostrarElementosCarito",
+					"request": {
+						"method": "GET",
+						"header": []
+					},
+					"response": []
+				},
+				{
+					"name": "IntroducirElementosCarrito",
+					"request": {
+						"method": "GET",
+						"header": []
+					},
+					"response": []
+				},
+				{
+					"name": "EliminarElementosCarrito",
+					"request": {
+						"method": "GET",
+						"header": []
+					},
+					"response": []
+				},
+				{
+					"name": "Checkout montoTotal",
+					"request": {
+						"method": "GET",
+						"header": []
+					},
+					"response": []
+				},
+				{
+					"name": "Pagar",
+					"request": {
+						"method": "GET",
+						"header": []
+					},
+					"response": []
+				},
+				{
+					"name": "OrdenesUsuario",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"userId\": 1,  // ← EL ID QUE OBTUVISTE DEL PASO 2\r\n  \"totalAmount\": 150.50,\r\n  \"status\": \"Pending\",\r\n  \"orderItems\": []\r\n}"
+						},
+						"url": {
+							"raw": "http://localhost:5044/api/Orders/user/{userId}/orders",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "5044",
+							"path": [
+								"api",
+								"Orders",
+								"user",
+								"{userId}",
+								"orders"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "PaymentController",
+			"item": [
+				{
+					"name": "GetAll",
+					"request": {
+						"method": "GET",
+						"header": []
+					},
+					"response": []
+				},
+				{
+					"name": "GetByOrderId",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:5044/api/Payments/order/{orderId}",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "5044",
+							"path": [
+								"api",
+								"Payments",
+								"order",
+								"{orderId}"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "GetById",
+					"request": {
+						"method": "GET",
+						"header": []
+					},
+					"response": []
+				}
+			]
+		}
+	]
+}
